@@ -1,0 +1,16 @@
+{
+  "name": "stride",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "puppeteer-core": "^23.11.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
